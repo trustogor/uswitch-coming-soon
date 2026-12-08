@@ -1,6 +1,3 @@
-Paste this into the README, or save it as `README.md` in the repo root:
-
-```markdown
 # uSwitch coming soon page
 
 A single static HTML page holding the uSwitch launch announcement while the main app is being rebuilt.
@@ -16,4 +13,3 @@ Hosted on Netlify. Connected to this repo, so every push to the main branch rede
 ## Updating
 
 Edit `index.html` and push. Netlify picks it up within a minute.
-```
