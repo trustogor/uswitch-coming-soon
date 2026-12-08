@@ -10,6 +10,3 @@ A single static HTML page holding the uSwitch launch announcement while the main
 
 Hosted on Netlify. Connected to this repo, so every push to the main branch redeploys automatically. Publish directory is the repo root.
 
-## Updating
-
-Edit `index.html` and push. Netlify picks it up within a minute.
